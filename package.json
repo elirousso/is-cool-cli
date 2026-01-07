@@ -1,0 +1,28 @@
+{
+  "name": "is-cool-cli",
+  "version": "0.0.1",
+  "description": "A simple CLI that checks if a string contains 'cool'",
+  "main": "index.js",
+  "bin": {
+    "iscool": "./index.js"
+  },
+  "scripts": {
+    "test": "node index.js 'this is cool'"
+  },
+  "keywords": [
+    "cli",
+    "cool",
+    "string",
+    "check"
+  ],
+  "author": "Eli Rousso",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/YOUR_USERNAME/is-cool-cli.git"
+  },
+  "homepage": "https://github.com/YOUR_USERNAME/is-cool-cli#readme",
+  "bugs": {
+    "url": "https://github.com/YOUR_USERNAME/is-cool-cli/issues"
+  }
+}
