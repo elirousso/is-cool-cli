@@ -19,10 +19,10 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/YOUR_USERNAME/is-cool-cli.git"
+    "url": "https://github.com/elirousso/is-cool-cli.git"
   },
-  "homepage": "https://github.com/YOUR_USERNAME/is-cool-cli#readme",
+  "homepage": "https://github.com/elirousso/is-cool-cli#readme",
   "bugs": {
-    "url": "https://github.com/YOUR_USERNAME/is-cool-cli/issues"
+    "url": "https://github.com/elirousso/is-cool-cli/issues"
   }
 }
